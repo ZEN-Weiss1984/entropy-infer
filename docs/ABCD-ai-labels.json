@@ -1,0 +1,967 @@
+{
+  "schema": 1,
+  "source_sha256": "e42b751e0030bab4ca12b715ab8e8b915da43ae34521ffd54474e0ec437b6210",
+  "annotator": "AI 局部盲读（非人工）",
+  "entries": [
+    {
+      "case_id": "afe01bc19eb51031",
+      "trace_id": "aime24-88-02",
+      "pos": 2417,
+      "token_id": 21,
+      "note": {
+        "labels": [
+          "关键变量或对象的选择"
+        ],
+        "comment": "取大半径六作所设中心的首坐标，决定后续距离估计。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "ac3d8b65e73cf425",
+      "trace_id": "aime25-5-07",
+      "pos": 3152,
+      "token_id": 1537,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "前面已点明末位属于偶数位置，此处复述同一位置。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "8d66df4279cc62de",
+      "trace_id": "aime25-5-07",
+      "pos": 1038,
+      "token_id": 11,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "逗号将肯定答语与紧接着的求和说明隔开。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "97843fd040490d66",
+      "trace_id": "aime25-5-07",
+      "pos": 5151,
+      "token_id": 16,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "按前表顺序抄入第二组的计数，尚未求出总和。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "3e3edf2329002f3a",
+      "trace_id": "aime25-16-01",
+      "pos": 1543,
+      "token_id": 16184,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "沿用刚列过的坐标一词，接着复述横轴上的数值。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "3d65e8cb46b33319",
+      "trace_id": "aime24-72-00",
+      "pos": 1408,
+      "token_id": 311,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "不定式标记接在比较级后，引出更容易做的运算。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "d1c8e6edb85c7634",
+      "trace_id": "aime24-84-02",
+      "pos": 1191,
+      "token_id": 29456,
+      "note": {
+        "labels": [
+          "数学计算结果"
+        ],
+        "comment": "上标二是原分子再乘一次同一变量所得的指数。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "2375fada1949741f",
+      "trace_id": "aime24-67-04",
+      "pos": 3283,
+      "token_id": 14186,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "照前面已给的倒数代换，补齐分母及除号。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "a06448d8fc54e50a",
+      "trace_id": "aime25-16-01",
+      "pos": 1508,
+      "token_id": 43876,
+      "note": {
+        "labels": [
+          "不同的语言组织方式"
+        ],
+        "comment": "把上一句的关键词单列为标题，引出三点坐标清单。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "10e085308d4e11f6",
+      "trace_id": "aime24-67-04",
+      "pos": 5546,
+      "token_id": 1124,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "反斜杠用于起始后面的对数排版命令。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "bd28055c3d7045ae",
+      "trace_id": "aime25-5-07",
+      "pos": 4458,
+      "token_id": 320,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "左括号开始列出和为八的第一对奇数。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "11880ca5ea51fee2",
+      "trace_id": "aime24-88-02",
+      "pos": 2374,
+      "token_id": 702,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "沿用上文叙述球半径的动词，自然接上已知数值。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "b861366449b63135",
+      "trace_id": "aime24-84-02",
+      "pos": 2532,
+      "token_id": 382,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "句点和空行分开依次列出的第一和第二个方程。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "9ac5303feb9ce2f6",
+      "trace_id": "aime24-72-00",
+      "pos": 2848,
+      "token_id": 3331,
+      "note": {
+        "labels": [
+          "固定表达"
+        ],
+        "comment": "与后面的介词组成表示暂且停一下的惯用语。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "9f9f4cec20f94c49",
+      "trace_id": "aime24-67-04",
+      "pos": 2447,
+      "token_id": 8672,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "两个符号分别闭合行内公式并结束改写方程的句子。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "0310996c440eac23",
+      "trace_id": "aime24-67-04",
+      "pos": 4804,
+      "token_id": 421,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "在检查动词后引出是否成立的宾语从句。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "b17b49ccbed15e73",
+      "trace_id": "aime24-88-02",
+      "pos": 15736,
+      "token_id": 15,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "圆心写成沿首轴偏移的形式，末位顺势补零。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "74ac78cf9b6ba553",
+      "trace_id": "aime24-72-00",
+      "pos": 1514,
+      "token_id": 220,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "空格把等号与平方展开式的首项隔开。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "8864a51b89170f28",
+      "trace_id": "aime24-72-00",
+      "pos": 3071,
+      "token_id": 7493,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "回指刚才得到的单变量表达式，沿用同一名词。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "a5f94fba3b5ebf90",
+      "trace_id": "aime25-16-01",
+      "pos": 2925,
+      "token_id": 24528,
+      "note": {
+        "labels": [
+          "多种等价表达"
+        ],
+        "comment": "用简短动词报告前面解出的坐标，也可说求得或得到。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "744d2ee243716e94",
+      "trace_id": "aime25-6-06",
+      "pos": 2682,
+      "token_id": 12824,
+      "note": {
+        "labels": [
+          "验证或纠错"
+        ],
+        "comment": "这个强调词表明经过回想后暂时确认了面积公式。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "882d325f8a9869a7",
+      "trace_id": "aime25-6-06",
+      "pos": 2763,
+      "token_id": 279,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "定冠词限定所说的两条对边，后文才质疑公式。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "d9bef1984cf39d46",
+      "trace_id": "aime25-6-06",
+      "pos": 1229,
+      "token_id": 15136,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "补全乘号的排版命令，连接提出的因子与根式。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "525633ba745cd933",
+      "trace_id": "aime25-6-06",
+      "pos": 3076,
+      "token_id": 1128,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "关系代词引出表示先前所得结果的名词性从句。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "b3e76b7106498284",
+      "trace_id": "aime24-84-02",
+      "pos": 1653,
+      "token_id": 692,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "右括号收束指数，空行分开乘积与合并指数两步。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "01beda51dc90de0e",
+      "trace_id": "aime25-5-07",
+      "pos": 1011,
+      "token_id": 3040,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "重新说出前文反复提到的最大数字的个数。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "8d9610dd55a293b1",
+      "trace_id": "aime25-16-01",
+      "pos": 1201,
+      "token_id": 284,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "化简左侧后沿用等号，接回原方程右侧的常数。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "47186c800d35ad1f",
+      "trace_id": "aime24-88-02",
+      "pos": 1422,
+      "token_id": 6771,
+      "note": {
+        "labels": [
+          "固定表达"
+        ],
+        "comment": "与后面的缩写及假设动词构成引入设定的惯用句式。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "d7d8a7d1d57676c3",
+      "trace_id": "aime24-88-02",
+      "pos": 846,
+      "token_id": 13,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "句号结束大小半径的赋值说明，后文再概括。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "698e2b370ca5aefb",
+      "trace_id": "aime25-16-01",
+      "pos": 1924,
+      "token_id": 379,
+      "note": {
+        "labels": [
+          "关键变量或对象的选择"
+        ],
+        "comment": "以横轴上的线段为底，明确选取纵坐标来确定高。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "bb08e0c0d1011ca8",
+      "trace_id": "aime25-4-07",
+      "pos": 1829,
+      "token_id": 7039,
+      "note": {
+        "labels": [
+          "不同的语言组织方式"
+        ],
+        "comment": "作为段首过渡词，把第一种情况的总结接到第二种。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "beae40e8c4a13eed",
+      "trace_id": "aime25-4-07",
+      "pos": 511,
+      "token_id": 4710,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "空白和换行分隔整数条件说明与逐项讨论。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "f2d17e003f17b328",
+      "trace_id": "aime24-67-04",
+      "pos": 5737,
+      "token_id": 279,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "定冠词引出随后由从句指明的对数互反性质。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "747b04c3a354390b",
+      "trace_id": "aime25-4-07",
+      "pos": 3771,
+      "token_id": 13,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "句号结束对二次式的复述，下一句才提出分解。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "2477fcecb190f048",
+      "trace_id": "aime24-67-04",
+      "pos": 575,
+      "token_id": 419,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "指示代词回指两变量均大于一的已知要求。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "d1921f135886418f",
+      "trace_id": "aime24-84-02",
+      "pos": 2391,
+      "token_id": 505,
+      "note": {
+        "labels": [
+          "推理路径选择"
+        ],
+        "comment": "结合后半词可见此处提出把方程改写成指数形式。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "d59694b75f76019b",
+      "trace_id": "aime25-6-06",
+      "pos": 1991,
+      "token_id": 400,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "美元符号开启行内公式，随后重述平方和的值。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "cf7a5b0a4d33260a",
+      "trace_id": "aime24-67-04",
+      "pos": 1292,
+      "token_id": 3,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "美元符号起始公式，后面列出含同一对数的项。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "47ac90004cb0fafb",
+      "trace_id": "aime25-4-07",
+      "pos": 250,
+      "token_id": 284,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "按前一项的写法用等号连接系数名与取值。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "87adb678993487c6",
+      "trace_id": "aime25-16-01",
+      "pos": 2350,
+      "token_id": 1648,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "右括号结束点的坐标，冒号引出距离的计算式。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "d22cd118e4f5446d",
+      "trace_id": "aime24-72-00",
+      "pos": 1373,
+      "token_id": 19,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "末位数字补全刚才要求平方的三位数三百二十四。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "1b36128a2fa78c85",
+      "trace_id": "aime25-16-01",
+      "pos": 969,
+      "token_id": 54815,
+      "note": {
+        "labels": [
+          "逻辑判断或条件约束"
+        ],
+        "comment": "这个连接词指明下列两个方程由已给的距离关系推出。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "0b7d65ac6c130514",
+      "trace_id": "aime24-72-00",
+      "pos": 2032,
+      "token_id": 7414,
+      "note": {
+        "labels": [
+          "验证或纠错"
+        ],
+        "comment": "单独作答表示重算的平方与先前数值相符。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "54c960ed76a6f3bd",
+      "trace_id": "aime24-88-02",
+      "pos": 2925,
+      "token_id": 13824,
+      "note": {
+        "labels": [
+          "尚未解决的困难"
+        ],
+        "comment": "暂停原先的猜想，提示两种半径的大小关系仍有疑点。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "04c6603680a933ce",
+      "trace_id": "aime25-16-01",
+      "pos": 3317,
+      "token_id": 1077,
+      "note": {
+        "labels": [
+          "固定表达"
+        ],
+        "comment": "与后面的人称代词及检查动词组成常见自述句式。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "eb58aee6ca6c5c0d",
+      "trace_id": "aime25-5-07",
+      "pos": 1797,
+      "token_id": 323,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "并列连词接续数字范围与偶数位数量两项描述。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "874aeb3c2d26cdf5",
+      "trace_id": "aime24-67-04",
+      "pos": 3858,
+      "token_id": 4024,
+      "note": {
+        "labels": [
+          "策略切换"
+        ],
+        "comment": "特意指明回到最初的代换，接下来重新试代参数。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "6632f4f8d770d4ca",
+      "trace_id": "aime24-84-02",
+      "pos": 1925,
+      "token_id": 11,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "逗号跟在顺序词后面，分隔复核次序和具体内容。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "00513d9c44f29477",
+      "trace_id": "aime25-4-07",
+      "pos": 3682,
+      "token_id": 220,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "空格将总解数的文字说明与后续加减算式分开。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "f4a4281d96a9ec11",
+      "trace_id": "aime25-4-07",
+      "pos": 1142,
+      "token_id": 11,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "逗号分隔原点的两个坐标分量，符合数对记法。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "83e7c104ae4b180b",
+      "trace_id": "aime24-88-02",
+      "pos": 78,
+      "token_id": 12671,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "重述前文绕轴旋转的圆，直接延续题意说明。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "578bed612d15aa88",
+      "trace_id": "aime24-72-00",
+      "pos": 3110,
+      "token_id": 1077,
+      "note": {
+        "labels": [
+          "固定表达"
+        ],
+        "comment": "与前后词构成数学中引入假设的常用句式。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "7ef1cff866d99ff0",
+      "trace_id": "aime25-6-06",
+      "pos": 1742,
+      "token_id": 61,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "幂符号将括号中的底边表达式与指数二连接。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "5d6f77a8d8d5efc4",
+      "trace_id": "aime24-84-02",
+      "pos": 596,
+      "token_id": 44500,
+      "note": {
+        "labels": [
+          "不同的语言组织方式"
+        ],
+        "comment": "在分别处理两端后，用过渡词引出三式相乘的汇总。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "be11d9dc23dd4a08",
+      "trace_id": "aime25-5-07",
+      "pos": 2716,
+      "token_id": 15277,
+      "note": {
+        "labels": [
+          "逻辑判断或条件约束"
+        ],
+        "comment": "由个数上界推出可取值列表，连接词标明推论关系。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "9e31e898b350db04",
+      "trace_id": "aime25-6-06",
+      "pos": 677,
+      "token_id": 825,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "代词承接上文的底边名词，补全较短一边的说法。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "e364d3acaab7cb13",
+      "trace_id": "aime25-4-07",
+      "pos": 7810,
+      "token_id": 279,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "定冠词限定后面的唯一解集合，核查意图已在前面说出。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "7f672da67d0b4b89",
+      "trace_id": "aime25-4-07",
+      "pos": 2362,
+      "token_id": 279,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "定冠词引出最小值，与上文最大值的句式对称。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "061dd7ac3e47b3db",
+      "trace_id": "aime25-5-07",
+      "pos": 5555,
+      "token_id": 13,
+      "note": {
+        "labels": [
+          "格式或语法补全"
+        ],
+        "comment": "句点标记列表的第二个序号，后面接相应子集。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "f07e4000d48fdba7",
+      "trace_id": "aime24-88-02",
+      "pos": 12299,
+      "token_id": 15114,
+      "note": {
+        "labels": [
+          "验证或纠错"
+        ],
+        "comment": "用否定评价明确指出先前的位置假设可能有误。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "039d8c7893818ecf",
+      "trace_id": "aime24-84-02",
+      "pos": 2486,
+      "token_id": 4416,
+      "note": {
+        "labels": [
+          "不同的语言组织方式"
+        ],
+        "comment": "句首承接三个对数式，引出统一设元的段落。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "032dcc522d53ff32",
+      "trace_id": "aime24-84-02",
+      "pos": 331,
+      "token_id": 12564,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "分数乘积已经写出，动词顺势引出分子分母的化简。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "394c07407d3bd8af",
+      "trace_id": "aime24-72-00",
+      "pos": 1970,
+      "token_id": 9,
+      "note": {
+        "labels": [
+          "简单的局部延续"
+        ],
+        "comment": "沿用刚写出的乘法，在展开第一项时连接两个五十。",
+        "confidence": "高"
+      },
+      "revealed": false,
+      "before_reveal": null
+    },
+    {
+      "case_id": "c8a308dde697aab9",
+      "trace_id": "aime25-6-06",
+      "pos": 791,
+      "token_id": 5005,
+      "note": {
+        "labels": [
+          "不同的语言组织方式"
+        ],
+        "comment": "段首衔接底边假设与接下来的作垂线步骤。",
+        "confidence": "中"
+      },
+      "revealed": false,
+      "before_reveal": null
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "tasks": {
+    "train": [
+      "math500-39219375f94f7a59816f",
+      "math500-64c27a0cee626610cdda",
+      "math500-3025f8881f804c55c1e4",
+      "math500-62e8ae1afedb6c865eb1",
+      "math500-6c7c12883551defa2e76",
+      "math500-9f185abba510ba5b3c86",
+      "math500-3607edf56ffff2fab96d",
+      "math500-6fb1b21b9aaa412e2b73"
+    ],
+    "cal": [
+      "math500-74bec3706da349c06b23",
+      "math500-66935761b1476a8b26de"
+    ],
+    "anchor": [
+      "math500-1ef7adfce41f330eb510",
+      "math500-efcd261e46a5027dbba4"
+    ]
+  },
+  "old_groups": 50,
+  "old_mixed_string_only": 2,
+  "old_used_for_optimizer": false
+}

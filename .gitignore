@@ -1,0 +1,46 @@
+# Original notebook workspace and local deliverables
+/work/
+/outputs/
+
+# Machine-local model and run directories
+/experiment/data/
+/experiment/runs/
+/experiment/models/
+/experiment/checks/*/
+/experiment/pilot*/
+**/model_cache/
+**/cache/
+**/logs/
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.npy
+*.npz
+*.log
+*.zip
+*.tar
+*.tar.gz
+
+# Python and local editors
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Authentication and local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+.ssh/
+.netrc
+credentials.json

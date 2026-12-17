@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="482" viewBox="0 0 1100 482" font-family="Arial, sans-serif">
+<title>AIME    |    Branch effects</title>
+<rect x="0.00" y="0.00" width="1100.00" height="482.00" fill="#ffffff"/>
+<text x="42.00" y="41.00" fill="#132c46" font-size="24" text-anchor="start" font-weight="700">AIME    |    Branch effects</text>
+<text x="42.00" y="68.00" fill="#49617a" font-size="14" text-anchor="start" font-weight="400">Differences between matched positions. Horizontal bars show 95% intervals from the stratified question bootstrap.</text>
+<text x="252.00" y="108.00" fill="#132c46" font-size="16" text-anchor="start" font-weight="700">Squared success gap</text>
+<path d="M403.00 121.00L403.00 394.00" stroke="#49617a" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="149.00" fill="#814f94" font-size="14" text-anchor="start" font-weight="400">D−B    AIME 2024</text>
+<text x="232.00" y="149.00" fill="#49617a" font-size="12" text-anchor="end" font-weight="400">n=30</text>
+<path d="M351.64 145.00L537.82 145.00" stroke="#814f94" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="435.10" cy="145.00" r="5" fill="#814f94"/>
+<text x="632.00" y="149.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.01042</text>
+<text x="44.00" y="195.00" fill="#814f94" font-size="14" text-anchor="start" font-weight="400">D−B    AIME 2025</text>
+<text x="232.00" y="195.00" fill="#49617a" font-size="12" text-anchor="end" font-weight="400">n=30</text>
+<path d="M325.96 191.00L441.52 191.00" stroke="#814f94" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="383.74" cy="191.00" r="5" fill="#814f94"/>
+<text x="632.00" y="195.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">-0.00625</text>
+<text x="44.00" y="241.00" fill="#814f94" font-size="14" text-anchor="start" font-weight="700">D−B    AIME pooled</text>
+<text x="232.00" y="241.00" fill="#49617a" font-size="12" text-anchor="end" font-weight="400">n=60</text>
+<path d="M354.85 237.00L467.20 237.00" stroke="#814f94" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="409.42" cy="237.00" r="5" fill="#814f94"/>
+<text x="632.00" y="241.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.002083</text>
+<text x="44.00" y="287.00" fill="#19826e" font-size="14" text-anchor="start" font-weight="400">C−A    AIME 2024</text>
+<text x="232.00" y="287.00" fill="#49617a" font-size="12" text-anchor="end" font-weight="400">n=30</text>
+<path d="M319.54 283.00L467.20 283.00" stroke="#19826e" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="396.58" cy="283.00" r="5" fill="#19826e"/>
+<text x="632.00" y="287.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">-0.002083</text>
+<text x="44.00" y="333.00" fill="#19826e" font-size="14" text-anchor="start" font-weight="400">C−A    AIME 2025</text>
+<text x="232.00" y="333.00" fill="#49617a" font-size="12" text-anchor="end" font-weight="400">n=30</text>
+<path d="M364.48 329.00L480.04 329.00" stroke="#19826e" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="422.26" cy="329.00" r="5" fill="#19826e"/>
+<text x="632.00" y="333.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.00625</text>
+<text x="44.00" y="379.00" fill="#19826e" font-size="14" text-anchor="start" font-weight="700">C−A    AIME pooled</text>
+<text x="232.00" y="379.00" fill="#49617a" font-size="12" text-anchor="end" font-weight="400">n=60</text>
+<path d="M361.27 375.00L457.57 375.00" stroke="#19826e" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="409.42" cy="375.00" r="5" fill="#19826e"/>
+<text x="632.00" y="379.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.002083</text>
+<text x="252.00" y="418.00" fill="#49617a" font-size="12" text-anchor="middle" font-weight="400">-0.049</text>
+<text x="403.00" y="418.00" fill="#49617a" font-size="12" text-anchor="middle" font-weight="400">0</text>
+<text x="554.00" y="418.00" fill="#49617a" font-size="12" text-anchor="middle" font-weight="400">0.049</text>
+<text x="677.00" y="108.00" fill="#132c46" font-size="16" text-anchor="start" font-weight="700">Probability-weighted gap</text>
+<path d="M828.00 121.00L828.00 394.00" stroke="#49617a" stroke-width="1" stroke-dasharray="none"/>
+<path d="M770.38 145.00L962.82 145.00" stroke="#814f94" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="858.37" cy="145.00" r="5" fill="#814f94"/>
+<text x="1057.00" y="149.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.002131</text>
+<path d="M738.02 191.00L863.03 191.00" stroke="#814f94" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="803.80" cy="191.00" r="5" fill="#814f94"/>
+<text x="1057.00" y="195.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">-0.001698</text>
+<path d="M775.15 237.00L891.59 237.00" stroke="#814f94" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="831.08" cy="237.00" r="5" fill="#814f94"/>
+<text x="1057.00" y="241.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.0002164</text>
+<path d="M828.00 283.00L828.00 283.00" stroke="#19826e" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="828.00" cy="283.00" r="5" fill="#19826e"/>
+<text x="1057.00" y="287.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">5.166e-14</text>
+<path d="M828.00 329.00L828.00 329.00" stroke="#19826e" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="828.00" cy="329.00" r="5" fill="#19826e"/>
+<text x="1057.00" y="333.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">4.394e-13</text>
+<path d="M828.00 375.00L828.00 375.00" stroke="#19826e" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="828.00" cy="375.00" r="5" fill="#19826e"/>
+<text x="1057.00" y="379.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">2.455e-13</text>
+<text x="677.00" y="418.00" fill="#49617a" font-size="12" text-anchor="middle" font-weight="400">-0.0106</text>
+<text x="828.00" y="418.00" fill="#49617a" font-size="12" text-anchor="middle" font-weight="400">0</text>
+<text x="979.00" y="418.00" fill="#49617a" font-size="12" text-anchor="middle" font-weight="400">0.0106</text>
+<text x="44.00" y="454.00" fill="#132c46" font-size="14" text-anchor="start" font-weight="400">Positive values indicate larger consequences at the later-settling position. Forced top-2 alternatives cover one action pair.</text>
+</svg>

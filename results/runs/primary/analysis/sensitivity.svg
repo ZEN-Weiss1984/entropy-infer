@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="664" viewBox="0 0 1100 664" font-family="Arial, sans-serif">
+<title>Sensitivity to settling thresholds</title>
+<rect x="0.00" y="0.00" width="1100.00" height="664.00" fill="#ffffff"/>
+<text x="42.00" y="41.00" fill="#132c46" font-size="24" text-anchor="start" font-weight="700">Sensitivity to settling thresholds</text>
+<text x="42.00" y="68.00" fill="#49617a" font-size="14" text-anchor="start" font-weight="400">Late share among high-entropy positions minus late share among low-entropy positions. Box: primary setting. Gray: undefined.</text>
+<text x="44.00" y="122.00" fill="#132c46" font-size="15" text-anchor="start" font-weight="700">AIME 2024</text>
+<text x="44.00" y="146.00" fill="#49617a" font-size="13" text-anchor="start" font-weight="400">JSD cutoff (bits)</text>
+<text x="343.00" y="105.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.80</text>
+<text x="223.00" y="139.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.25</text>
+<rect x="247.00" y="115.00" width="192.00" height="36.00" fill="#b6c6d7"/>
+<text x="343.00" y="139.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+9.64 pp</text>
+<text x="223.00" y="179.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.50</text>
+<rect x="247.00" y="155.00" width="192.00" height="36.00" fill="#e1c7bc"/>
+<text x="343.00" y="179.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-7.13 pp</text>
+<text x="223.00" y="219.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.75</text>
+<rect x="247.00" y="195.00" width="192.00" height="36.00" fill="#ce9d8a"/>
+<text x="343.00" y="219.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-24.24 pp</text>
+<text x="541.00" y="105.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.85</text>
+<rect x="445.00" y="115.00" width="192.00" height="36.00" fill="#9eb5cb"/>
+<text x="541.00" y="139.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+17.93 pp</text>
+<rect x="443.00" y="153.00" width="196.00" height="40.00" fill="#132c46"/>
+<rect x="445.00" y="155.00" width="192.00" height="36.00" fill="#ead9d3"/>
+<text x="541.00" y="179.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-2.69 pp</text>
+<rect x="445.00" y="195.00" width="192.00" height="36.00" fill="#d5ac9c"/>
+<text x="541.00" y="219.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-16.92 pp</text>
+<text x="739.00" y="105.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.90</text>
+<rect x="643.00" y="115.00" width="192.00" height="36.00" fill="#91abc5"/>
+<text x="739.00" y="139.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+23.33 pp</text>
+<rect x="643.00" y="155.00" width="192.00" height="36.00" fill="#ebeff2"/>
+<text x="739.00" y="179.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+0.32 pp</text>
+<rect x="643.00" y="195.00" width="192.00" height="36.00" fill="#dbb9ab"/>
+<text x="739.00" y="219.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-11.78 pp</text>
+<text x="937.00" y="105.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.95</text>
+<rect x="841.00" y="115.00" width="192.00" height="36.00" fill="#89a5c1"/>
+<text x="937.00" y="139.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+27.32 pp</text>
+<rect x="841.00" y="155.00" width="192.00" height="36.00" fill="#d7dfe7"/>
+<text x="937.00" y="179.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+2.34 pp</text>
+<rect x="841.00" y="195.00" width="192.00" height="36.00" fill="#e3cbc1"/>
+<text x="937.00" y="219.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-5.97 pp</text>
+<text x="44.00" y="300.00" fill="#132c46" font-size="15" text-anchor="start" font-weight="700">AIME 2025</text>
+<text x="44.00" y="324.00" fill="#49617a" font-size="13" text-anchor="start" font-weight="400">JSD cutoff (bits)</text>
+<text x="343.00" y="283.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.80</text>
+<text x="223.00" y="317.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.25</text>
+<rect x="247.00" y="293.00" width="192.00" height="36.00" fill="#b7c7d7"/>
+<text x="343.00" y="317.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+9.30 pp</text>
+<text x="223.00" y="357.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.50</text>
+<rect x="247.00" y="333.00" width="192.00" height="36.00" fill="#e1c7bc"/>
+<text x="343.00" y="357.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-7.04 pp</text>
+<text x="223.00" y="397.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.75</text>
+<rect x="247.00" y="373.00" width="192.00" height="36.00" fill="#ce9d89"/>
+<text x="343.00" y="397.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-24.45 pp</text>
+<text x="541.00" y="283.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.85</text>
+<rect x="445.00" y="293.00" width="192.00" height="36.00" fill="#9db4cb"/>
+<text x="541.00" y="317.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+18.04 pp</text>
+<rect x="443.00" y="331.00" width="196.00" height="40.00" fill="#132c46"/>
+<rect x="445.00" y="333.00" width="192.00" height="36.00" fill="#ebddd7"/>
+<text x="541.00" y="357.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-2.07 pp</text>
+<rect x="445.00" y="373.00" width="192.00" height="36.00" fill="#d5ad9c"/>
+<text x="541.00" y="397.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-16.73 pp</text>
+<text x="739.00" y="283.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.90</text>
+<rect x="643.00" y="293.00" width="192.00" height="36.00" fill="#90abc4"/>
+<text x="739.00" y="317.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+23.74 pp</text>
+<rect x="643.00" y="333.00" width="192.00" height="36.00" fill="#e7ebef"/>
+<text x="739.00" y="357.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+0.60 pp</text>
+<rect x="643.00" y="373.00" width="192.00" height="36.00" fill="#dab8aa"/>
+<text x="739.00" y="397.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-12.00 pp</text>
+<text x="937.00" y="283.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.95</text>
+<rect x="841.00" y="293.00" width="192.00" height="36.00" fill="#88a4c0"/>
+<text x="937.00" y="317.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+27.71 pp</text>
+<rect x="841.00" y="333.00" width="192.00" height="36.00" fill="#d8e0e8"/>
+<text x="937.00" y="357.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+2.15 pp</text>
+<rect x="841.00" y="373.00" width="192.00" height="36.00" fill="#e2c9bf"/>
+<text x="937.00" y="397.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-6.43 pp</text>
+<text x="44.00" y="478.00" fill="#132c46" font-size="15" text-anchor="start" font-weight="700">MATH-500 calibration</text>
+<text x="44.00" y="502.00" fill="#49617a" font-size="13" text-anchor="start" font-weight="400">JSD cutoff (bits)</text>
+<text x="343.00" y="461.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.80</text>
+<text x="223.00" y="495.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.25</text>
+<rect x="247.00" y="471.00" width="192.00" height="36.00" fill="#b0c2d4"/>
+<text x="343.00" y="495.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+11.52 pp</text>
+<text x="223.00" y="535.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.50</text>
+<rect x="247.00" y="511.00" width="192.00" height="36.00" fill="#e3cbc1"/>
+<text x="343.00" y="535.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-5.99 pp</text>
+<text x="223.00" y="575.00" fill="#132c46" font-size="13" text-anchor="end" font-weight="400">0.75</text>
+<rect x="247.00" y="551.00" width="192.00" height="36.00" fill="#cfa08d"/>
+<text x="343.00" y="575.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-22.93 pp</text>
+<text x="541.00" y="461.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.85</text>
+<rect x="445.00" y="471.00" width="192.00" height="36.00" fill="#9eb5cb"/>
+<text x="541.00" y="495.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+17.87 pp</text>
+<rect x="443.00" y="509.00" width="196.00" height="40.00" fill="#132c46"/>
+<rect x="445.00" y="511.00" width="192.00" height="36.00" fill="#e9d8d1"/>
+<text x="541.00" y="535.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-2.93 pp</text>
+<rect x="445.00" y="551.00" width="192.00" height="36.00" fill="#d4ab9a"/>
+<text x="541.00" y="575.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-17.54 pp</text>
+<text x="739.00" y="461.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.90</text>
+<rect x="643.00" y="471.00" width="192.00" height="36.00" fill="#94adc6"/>
+<text x="739.00" y="495.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+22.21 pp</text>
+<rect x="643.00" y="511.00" width="192.00" height="36.00" fill="#eee3de"/>
+<text x="739.00" y="535.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-1.29 pp</text>
+<rect x="643.00" y="551.00" width="192.00" height="36.00" fill="#d9b5a6"/>
+<text x="739.00" y="575.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-13.32 pp</text>
+<text x="937.00" y="461.00" fill="#132c46" font-size="13" text-anchor="middle" font-weight="400">Depth fraction 0.95</text>
+<rect x="841.00" y="471.00" width="192.00" height="36.00" fill="#8da8c3"/>
+<text x="937.00" y="495.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+25.35 pp</text>
+<rect x="841.00" y="511.00" width="192.00" height="36.00" fill="#e4e9ee"/>
+<text x="937.00" y="535.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">+0.81 pp</text>
+<rect x="841.00" y="551.00" width="192.00" height="36.00" fill="#e1c6bb"/>
+<text x="937.00" y="575.00" fill="#132c46" font-size="14" text-anchor="middle" font-weight="400">-7.25 pp</text>
+</svg>

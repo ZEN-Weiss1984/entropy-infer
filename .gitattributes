@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Reproducibility checks hash the raw bytes of these captured records.
+results/** -text
+experiment/frozen-manifest.json -text
+results/** whitespace=cr-at-eol

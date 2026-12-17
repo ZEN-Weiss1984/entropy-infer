@@ -1,0 +1,28 @@
+{
+  "shape": [
+    2048,
+    28
+  ],
+  "config_sha": "5257426d1991fe09e4d38c56146cb04ab45690a085a0afb0be02d96cbe418037",
+  "vocab_sha": "c605f1c0a80a9501fca9782b942a7f01474e3f37b1c59e3efea82da0e2f20376",
+  "weights": {
+    "model-00001-of-00002.safetensors": [
+      3441185608,
+      1797186178476616022
+    ],
+    "model-00002-of-00002.safetensors": [
+      622329984,
+      1797185744300635124
+    ]
+  },
+  "plan_hash": "f64d6bfa7a10c04358b4a91d9758f66fb42b37f7ef68c5258c9a768d89dbf25d",
+  "seed": 20261217,
+  "max_new": 1536,
+  "draws": 4,
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": 20,
+  "lr": 0.01,
+  "norm_cap": 0.25,
+  "rank": 16
+}

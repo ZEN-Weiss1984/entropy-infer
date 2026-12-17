@@ -1,0 +1,31 @@
+{
+  "shape": [
+    4096,
+    36
+  ],
+  "config_sha": "db9a057024370dc56a8bba76b9f274692c2094615dc4da1497ce830d14707bc6",
+  "vocab_sha": "c605f1c0a80a9501fca9782b942a7f01474e3f37b1c59e3efea82da0e2f20376",
+  "weights": {
+    "model-00001-of-00005.safetensors": [
+      3996250744,
+      1797493046492335399
+    ],
+    "model-00002-of-00005.safetensors": [
+      3993160032,
+      1797493056452256487
+    ],
+    "model-00003-of-00005.safetensors": [
+      3959604768,
+      1797493069628152115
+    ],
+    "model-00004-of-00005.safetensors": [
+      3187841392,
+      1797493080192068450
+    ],
+    "model-00005-of-00005.safetensors": [
+      1244659840,
+      1797493088520002503
+    ]
+  },
+  "plan": "885b3b5580d30ebc87aac4adbd2e9b277b41553ba70cfb0ded72baf203e4294b"
+}

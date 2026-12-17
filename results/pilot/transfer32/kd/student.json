@@ -1,0 +1,19 @@
+{
+  "shape": [
+    2048,
+    28
+  ],
+  "config_sha": "5257426d1991fe09e4d38c56146cb04ab45690a085a0afb0be02d96cbe418037",
+  "vocab_sha": "c605f1c0a80a9501fca9782b942a7f01474e3f37b1c59e3efea82da0e2f20376",
+  "weights": {
+    "model-00001-of-00002.safetensors": [
+      3441185608,
+      1797186178476616022
+    ],
+    "model-00002-of-00002.safetensors": [
+      622329984,
+      1797185744300635124
+    ]
+  },
+  "plan": "885b3b5580d30ebc87aac4adbd2e9b277b41553ba70cfb0ded72baf203e4294b"
+}
